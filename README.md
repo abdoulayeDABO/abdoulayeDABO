@@ -16,4 +16,5 @@ You can find me on:
 
 * [LinkedIn](https://linkedin.com/in/abdoulaye-dabo-39625023a)
 * [Email: daabdabo@gmail.com](mailto:daabdabo@gmail.com)
-* [GitHub as @tonpseudo (you are here)](https://github.com/tonpseudo)
+* [GitHub as @abdoulayeDABO](https://github.com/abdoulayeDABO)
+* [Personal website](https://abdoulayedabo.github.io/)
